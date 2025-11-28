@@ -1,0 +1,18 @@
+{% extends "inventario/base.html" %}
+{% block title %}Lista de Productos{% endblock %}
+{% block content %}
+<h2>Productos</h2>
+<ul class="card-list">
+    {% for producto in productos %}
+    <li class="card">
+        <strong>{{ producto.name }}</strong><br>
+        SKU: {{ producto.sku }}<br>
+        Precio: ${{ producto.price }}<br>
+        Stock: {{ producto.stock_quantity }}<br>
+        <a href="{% url 'productos-detalle' producto.pk %}">Ver detalle</a>
+    </li>
+    {% empty %}
+    <li>No hay productos registrados.</li>
+    {% endfor %}
+</ul>
+{% endblock %}

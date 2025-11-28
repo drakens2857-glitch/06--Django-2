@@ -1,0 +1,7 @@
+{% extends "inventario/base.html" %}
+{% block title %}Inicio{% endblock %}
+{% block content %}
+<h2>Bienvenido</h2>
+<p>Usa el menú para navegar.</p>
+<a href="{% url 'productos-lista' %}" class="button">Ver Productos</a>
+{% endblock %}

@@ -1,0 +1,9 @@
+{% extends "inventario/base.html" %}
+{% block title %}Detalle{% endblock %}
+{% block content %}
+<h2>{{ producto.name }}</h2>
+<p><strong>SKU:</strong> {{ producto.sku }}</p>
+<p><strong>Precio:</strong> ${{ producto.price }}</p>
+<p><strong>Stock:</strong> {{ producto.stock_quantity }}</p>
+<a href="{% url 'productos-lista' %}">Volver</a>
+{% endblock %}
